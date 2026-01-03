@@ -1,0 +1,40 @@
+input[type="text"]
+{
+    border: 3px solid blue;
+}
+input[type="number"]
+{
+    border: 3px dotted red;
+}
+li:nth-child(1)
+{
+    background-color: yellow;
+    font-style: italic;
+    font-weight: bolder;
+}
+div+p
+{
+    background-color: green;
+}
+h2:hover
+{
+    color: blue;
+    font-weight: bolder;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: aquamarine;
+    cursor: pointer;
+    text-transform: capitalize;
+}
+#demo1::before
+{
+    content: "👮";
+}
+#demo2::after
+{
+    content: "👥";
+}
+h2::first-letter
+{
+    color: red;
+    font-size: 45px;
+}
